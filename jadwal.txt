@@ -1,0 +1,11 @@
+# Format: JAM - KEGIATAN
+# Edit jadwal Anda di sini!
+
+08:00 - Bangun tidur & sarapan
+09:00 - Belajar Matematika
+11:30 - Istirahat
+14:00 - Kelas (Jam 2 Siang)
+15:30 - Baca materi Claude
+17:00 - Deadline tugas submit
+19:00 - Makan malam
+21:00 - Review & tidur
